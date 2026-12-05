@@ -9,7 +9,7 @@ launcher installs still download into the app's data folder, the same way
 Prism Launcher downloads Minecraft versions.
 
 The host needs Flatpak, Flatpak Builder, and the per-user
-`org.freedesktop.Platform//25.08` and `org.freedesktop.Sdk//25.08`. The build
+`org.freedesktop.Platform//26.08` and `org.freedesktop.Sdk//26.08`. The build
 script does not install or update those dependencies.
 
 ```sh
