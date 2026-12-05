@@ -1,7 +1,8 @@
 # Building the Flatpak
 
 The manifest repackages the official, checksum-pinned Horizon launcher
-tarball for x86_64, with the upstream desktop entry and icon.
+tarball for x86_64, with copies of the upstream desktop entry and icon in
+`flatpak/`.
 `HORIZON_LAUNCHER_NO_SELF_UPDATE` turns off the launcher's updater, since
 `/app` is read-only and Flatpak owns the launcher. The game versions the
 launcher installs still download into the app's data folder, the same way

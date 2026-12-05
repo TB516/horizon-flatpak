@@ -14,6 +14,12 @@
   <url type="bugtracker">https://github.com/horizon-rust/horizon/issues</url>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="0.2.109-mirror.3" date="2026-12-04">
+      <url type="details">https://playhorizon.dev/releases</url>
+      <description>
+        <p>A stopgap launcher from Horizon's download mirror, since GitHub hides Horizon. It installs the game and mods from the mirror again.</p>
+      </description>
+    </release>
     <release version="0.2.107" date="2026-11-22">
       <url type="details">https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.107</url>
       <description></description>

@@ -28,8 +28,11 @@ modules:
       - install -Dm644 dev.playhorizon.Launcher.metainfo.xml /app/share/metainfo/dev.playhorizon.Launcher.metainfo.xml
     sources:
       - type: archive
-        url: https://github.com/horizon-rust/horizon/releases/download/launcher%400.2.107/horizon-launcher-linux-x86_64.tar.gz
-        sha256: e466ba53e654abf4d8a58bd9177c5fa212d9ddd6dc563f32ecfb8c4f337ae7aa
+        # GitHub hides the upstream repository, so this is pinned by hand to the
+        # stopgap build on Horizon's mirror. The checker below returns to GitHub
+        # releases once GitHub shows the repository again.
+        url: https://dl.playhorizon.dev/launcher%400.2.109-mirror.3/horizon-launcher-linux-x86_64.tar.gz
+        sha256: b14cb7ada3c58f0b40e708262c016b4ec81841cd28b982fc9dac70694b458f6f
         strip-components: 0
         x-checker-data:
           type: json
@@ -44,11 +47,11 @@ modules:
           timestamp-query: >-
             first(.[] | select(.tag_name | startswith("launcher@"))) | .published_at
           is-main-source: true
+      # Copies of upstream's packaging/linux/horizon-launcher.desktop and
+      # packaging/icons/hicolor/scalable/apps/horizon.svg at f4d8d62.
       - type: file
-        url: https://raw.githubusercontent.com/horizon-rust/horizon/f4d8d62c31ec2b08046faded7bef1b476783f319/packaging/linux/horizon-launcher.desktop
-        sha256: 436447e5ce86e144d744cf8f0e57aaeb2fe7f16e35cf62f4a3c7a56b0b0ddf31
+        path: horizon-launcher.desktop
       - type: file
-        url: https://raw.githubusercontent.com/horizon-rust/horizon/f4d8d62c31ec2b08046faded7bef1b476783f319/packaging/icons/hicolor/scalable/apps/horizon.svg
-        sha256: 2a8c0871ae8a1fc4d3be47c8ce187ee5411d9553da241411ddd7e75c61373eb3
+        path: horizon.svg
       - type: file
         path: dev.playhorizon.Launcher.metainfo.xml

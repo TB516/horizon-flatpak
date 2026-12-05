@@ -19,6 +19,15 @@ Squash-merging a PR with several commits uses its title as the commit
 message, so PR titles use the `type(scope): description` format, such as
 `chore(flatpak): update Horizon to 0.2.64`.
 
+While GitHub hides the upstream repository, the checker can't reach its
+releases, so the launcher is pinned by hand to a build on Horizon's mirror,
+`dl.playhorizon.dev`. New mirror launchers appear only on
+<https://playhorizon.dev/releases>: update the URL and SHA-256 in the manifest
+and add the release to the metainfo yourself. Once GitHub shows the repository
+again, the checker's next run moves the URL back to the newest GitHub
+`launcher@` release. The checker doesn't compare versions, so if that release
+is older than the mirror build, close its PR before it merges itself.
+
 To run the same update locally:
 
 ```sh
