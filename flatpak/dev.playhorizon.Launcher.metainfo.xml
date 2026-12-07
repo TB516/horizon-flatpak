@@ -14,6 +14,12 @@
   <url type="bugtracker">https://github.com/horizon-rust/horizon/issues</url>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="0.2.109-mirror.4" date="2026-12-06">
+      <url type="details">https://playhorizon.dev/releases</url>
+      <description>
+        <p>Accepts game releases signed with Horizon's new release key, so new game versions keep installing. Encrypted (eCryptfs), bcachefs, JFS, ReiserFS and NILFS2 home folders work again, and the list of game versions stays visible offline.</p>
+      </description>
+    </release>
     <release version="0.2.109-mirror.3" date="2026-12-04">
       <url type="details">https://playhorizon.dev/releases</url>
       <description>
