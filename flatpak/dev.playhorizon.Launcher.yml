@@ -31,8 +31,8 @@ modules:
         # GitHub hides the upstream repository, so this is pinned by hand to the
         # stopgap build on Horizon's mirror. The checker below returns to GitHub
         # releases once GitHub shows the repository again.
-        url: https://github.com/horizon-rust/horizon/releases/download/launcher%400.2.160/horizon-launcher-linux-x86_64.tar.gz
-        sha256: df8608f013ed845af45678de601d89797431edcd45e6352babf240447f5601bb
+        url: https://github.com/horizon-rust/horizon/releases/download/launcher%400.2.167/horizon-launcher-linux-x86_64.tar.gz
+        sha256: dd073850b86a49694444128e0bf765bb8e4ac9caa41dcc260222bc385baee267
         strip-components: 0
         x-checker-data:
           type: json
