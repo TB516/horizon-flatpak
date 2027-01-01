@@ -14,9 +14,13 @@
   <url type="bugtracker">https://github.com/horizon-rust/horizon/issues</url>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="0.2.183" date="2027-01-01">
+      <url type="details">https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.183</url>
+      <description></description>
+    </release>
     <release version="0.2.171" date="2026-12-31">
       <url type="details">https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.171</url>
-      <description></description>
+      <description/>
     </release>
     <release version="0.2.167" date="2026-12-30">
       <url type="details">https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.167</url>
